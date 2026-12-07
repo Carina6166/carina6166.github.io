@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wanjing (Carina) Wang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a first-person story, calm and confident; each chapter hands off to the next.
+   IDEA: a journey line, from supply chains to computer science to health AI, that the page walks along.
+   PICTURE: hero path with three milestones; ReCARDO network map; a workload curve.
+   COLOUR and TYPE: UT burnt orange #BF5700 + charcoal #333F48 + limestone; Libre Franklin + Open Sans.
+   LAYOUT: hero, then chapters that alternate light and charcoal bands; story text left, evidence right. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#22282d,#eceae4);--mut:light-dark(#5d666d,#a9b0b5);--line:light-dark(#e3e0d8,#2f353a);--soft:light-dark(#f6f4ef,#1e2226);--or:#BF5700;--or2:light-dark(#BF5700,#f08a3c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}h3{font-size:19px;font-weight:700}
+a{color:var(--or2)}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.kick{font-family:"Libre Franklin";font-weight:700;color:var(--or2);font-size:15px;margin-bottom:10px}
+.story p{margin:16px 0 0;max-width:62ch}.story p:first-of-type{margin-top:18px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dark{background:#333F48;color:#fff}.dark .kick{color:#f6a660}.dark h2{color:#fff}.dark .story p{color:#dcdad3}.dark a{color:#f6a660}
+.soft{background:var(--soft)}
+.next{margin-top:28px;font-family:"Libre Franklin";font-weight:600;font-size:15px;color:var(--mut)}.dark .next{color:#b9c2c8}
+.next::before{content:"↓ ";color:var(--or2)}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:#2b353d;color:#fff;display:flex;gap:16px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
+.nav b{font-family:"Libre Franklin";font-weight:800;margin-right:auto;font-size:17px}
+.nav a{color:#e9e6dd;text-decoration:none;font-size:14.5px;padding:6px 0}.nav a:hover{color:#fff;text-decoration:underline}
+.nav a:focus-visible,.btn:focus-visible{outline:3px solid #f6a660;outline-offset:2px}
+@media(max-width:760px){.nav{position:static}}
+.hero{padding-top:clamp(32px,5vw,72px)}
+.hero h1{font-size:clamp(38px,5.2vw,58px);font-weight:800}
+.who{display:flex;gap:18px;align-items:center;margin-top:22px}
+.who img{width:104px;height:156px;object-fit:cover;border-radius:10px;border:3px solid #f6a660;box-shadow:0 10px 24px rgba(0,0,0,.35);flex:none}
+.hero .t{font-family:"Libre Franklin";font-weight:800;color:#fff;font-size:clamp(18px,1.9vw,21px);line-height:1.3}.hero .t span{font-weight:600;color:#f6a660;font-size:15px;line-height:1.5;display:inline-block;margin-top:4px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;font-size:15px}
+.b1{background:#BF5700;color:#fff!important}.b2{border:1.5px solid #9CADB7;color:#fff!important}
+.path{width:100%;height:auto;display:block}
+.walk{stroke-dasharray:6 10;animation:wk 3s linear infinite}@keyframes wk{to{stroke-dashoffset:-32}}
+</style>
+<nav class="nav" aria-label="Sections">
+  <b>Wanjing (Carina) Wang</b>
+  <a href="#roots">Roots</a><a href="#build">Building</a><a href="#mission">Mission</a><a href="#ohdsi">OHDSI</a><a href="#rhythm">Rhythm</a><a href="#visible">Visibility</a><a href="#research">Research</a><a href="#beyond">Beyond work</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="band dark hero">
+  <div class="wrap two">
+    <div class="story">
+      <div class="kick">Dell Medical School · The University of Texas at Austin</div>
+      <h1>From supply chains to health AI: how I keep research moving.</h1>
+      <div class="who"><img src="photo.jpg" alt="Portrait of Wanjing (Carina) Wang" width="200" height="300"><div class="t">Wanjing (Carina) Wang, MS<br><span>Research Program Coordinator, TEAM-AI Lab<br>Health AI &amp; Operations Lead, ReCARDO Workstreams 2 &amp; 4<br>Coordinator, OHDSI Psychiatry NLP Study</span></div></div>
+      <p>I started out learning how goods and information move through a supply chain. Then I learned to write the software behind those systems. That rare pairing, an operator's discipline and an engineer's toolkit, is what I bring to health AI research. Today I use both to keep two research networks, ReCARDO and the OHDSI Psychiatry NLP Study, on schedule and visible.</p>
+      <div class="btns"><a class="btn b1" href="#roots">About my work</a><a class="btn b2" href="#contact">Get in touch</a></div>
+    </div>
+    <svg class="path" viewBox="0 0 520 440" role="img" aria-label="A path with three milestones: Rutgers Business School 2015, University of Pennsylvania 2024, and Dell Medical School today">
+      <path d="M60 390 C 160 390, 150 270, 250 260 S 360 200, 330 130 S 420 50, 470 52" fill="none" stroke="#4c5a65" stroke-width="16" stroke-linecap="round"/>
+      <path class="walk" d="M60 390 C 160 390, 150 270, 250 260 S 360 200, 330 130 S 420 50, 470 52" fill="none" stroke="#f6a660" stroke-width="3" stroke-linecap="round"/>
+      <g font-family="Libre Franklin,Arial">
+        <ellipse cx="60" cy="404" rx="24" ry="6" fill="#000" opacity=".25"/><circle cx="60" cy="390" r="20" fill="#D6D2C4"/><circle cx="60" cy="390" r="8" fill="#333F48"/>
+        <text x="94" y="384" fill="#fff" font-size="17" font-weight="800">2015 · Rutgers Business School</text><text x="94" y="404" fill="#c9c4b4" font-size="14">Supply chain, operations and SQL</text>
+        <ellipse cx="250" cy="274" rx="24" ry="6" fill="#000" opacity=".25"/><circle cx="250" cy="260" r="20" fill="#D6D2C4"/><circle cx="250" cy="260" r="8" fill="#333F48"/>
+        <text x="282" y="282" fill="#fff" font-size="17" font-weight="800">2024 · Penn Engineering</text><text x="282" y="302" fill="#c9c4b4" font-size="14">Computer science, NLP and AI</text>
+        <ellipse cx="470" cy="68" rx="28" ry="7" fill="#000" opacity=".25"/><circle cx="470" cy="52" r="26" fill="#BF5700"/><circle cx="470" cy="52" r="26" fill="none" stroke="#f6a660" stroke-width="2"/><path d="M459 52l8 8 14-16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="436" y="112" text-anchor="end" fill="#fff" font-size="17" font-weight="800">Now · Dell Medical School</text><text x="436" y="132" text-anchor="end" fill="#c9c4b4" font-size="14">Coordinating ReCARDO and OHDSI studies</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,2.6vw,28px)}
+.deg{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.gpa{font-family:"Libre Franklin";font-weight:800;font-size:38px;color:var(--or2);line-height:1;white-space:nowrap}.gpa small{font-size:14px;color:var(--mut);font-weight:600;margin-left:4px}
+.card .m{color:var(--mut);font-size:15px;margin:8px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:14px;background:var(--soft)}
+.chip.sql{border-color:var(--or);background:color-mix(in srgb,var(--or) 10%,var(--bg))}.chip.sql strong{color:var(--or2);font-family:"Libre Franklin";font-weight:800}
+.note{font-size:14.5px;color:var(--mut);margin-top:14px}
+</style>
+<section class="band" id="roots"><div class="wrap two">
+  <div class="story">
+    <div class="kick">Background</div>
+    <h2>Learning how complex systems run on time</h2>
+    <p>At Rutgers Business School I studied supply chain and marketing science: how materials, information and decisions pass through many hands without getting stuck. I made the Dean's List every semester.</p>
+    <p>Management information systems gave me my first hands-on work with data. I learned to design databases and query them in <b>SQL</b>. As a head teaching assistant in accounting and information systems, I learned to read financial records closely and explain them clearly.</p>
+  </div>
+  <div class="card">
+    <div class="deg"><h3>Rutgers Business School<br><span style="font-weight:600;font-size:16px">New Brunswick</span></h3><div class="gpa">3.82<small>/ 4.00</small></div></div>
+    <div class="m">B.S., Supply Chain &amp; Marketing Science · 2015 · <b>Dean's List, all semesters</b></div>
+    <div class="chips"><span class="chip">Supply chain &amp; operations</span><span class="chip sql"><strong>SQL</strong> · Management Information Systems</span><span class="chip">Database design &amp; queries</span><span class="chip">Financial accounting</span><span class="chip">Statistics</span></div>
+    <div class="note">Head teaching assistant, accounting and information systems</div>
+  </div>
+</div></section>
+
+<section class="band soft" id="build"><div class="wrap two">
+  <div class="card">
+    <div class="deg"><h3>University of Pennsylvania<br><span style="font-weight:600;font-size:16px">School of Engineering and Applied Science</span></h3><div class="gpa">3.90<small>/ 4.00</small></div></div>
+    <div class="m">Master of Computer &amp; Information Technology (MCIT) · August 2024</div>
+    <div class="chips" id="penn"></div>
+    <div class="note">Also completed the Teaching &amp; Learning Practicum.</div>
+  </div>
+  <div class="story">
+    <div class="kick">Graduate training</div>
+    <h2>From running systems to building them</h2>
+    <p>Working with data made me want to build the tools myself, so I went to Penn Engineering for a master's in computer and information technology. I started with software development and algorithms and went on to the subjects that matter most in medicine today: natural language processing, machine learning, artificial intelligence and big-data analytics.</p>
+    <p>I came out with two ways of looking at a problem. One is an operator's: what has to happen, by when, and who owns it. The other is an engineer's: how to build the tool that makes it happen.</p>
+  </div>
+</div></section>
+
+<style>
+.mapcard{margin:0;background:#f7f5f0;color:#2b3238;border-radius:14px;padding:18px 18px 14px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.logo{display:block;width:min(340px,80%);height:auto;margin:2px auto 6px}
+.map{display:block;width:100%;height:auto}
+.flow{stroke-dasharray:3 9;animation:fl 2.6s linear infinite}@keyframes fl{to{stroke-dashoffset:-24}}
+.sites{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 14px;font-size:13px;line-height:1.35}
+.sites li{display:flex;gap:7px;align-items:baseline}
+.sites b{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#333F48;color:#fff;font-size:10.5px;font-family:"Libre Franklin"}
+.sites .ws b{background:#BF5700}.sites .me b{background:#1f4e79}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;margin-top:8px;color:#4a525a}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.sites li.ws{font-weight:600}.sites li.off{color:#7a8086}.sites li.off b{background:#b5b0a5}
+.mapcard figcaption{font-size:13px;color:#5d666d;margin-top:10px;border-top:1px solid #e3e0d8;padding-top:8px}
+.ohdsi{margin-top:24px;border-left:3px solid #f6a660;padding:4px 0 4px 18px}.ohdsi h3{color:#fff;font-size:18px}.ohdsi p{margin:8px 0 0!important;color:#dcdad3;font-size:15.5px;max-width:62ch}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}
+.facts div b{display:block;font-family:"Libre Franklin";font-weight:800;font-size:34px;line-height:1;color:#f6a660}.facts div span{font-size:14px;color:#c9c4b4}
+@media(max-width:420px){.sites{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="mission"><div class="wrap two">
+  <div class="story">
+    <div class="kick">ReCARDO</div>
+    <h2>Putting both to work for Alzheimer's research</h2>
+    <p>At Dell Medical School, health AI research needs both skills. I coordinate Workstreams 2 and 4 of <b>ReCARDO</b>, an NIA-funded network that uses real-world data to build common data elements for Alzheimer's disease and related dementias. Workstream 2 covers biomedical NLP and Workstream 4 covers real-world data.</p>
+    <p>With 11 institutions involved, the science only moves if the logistics do, and this is where my supply-chain training pays off. I track timelines, decisions and action items the way you track inventory, so each one has an owner and a due date. I run the biweekly WS2 + WS4 meetings and the deep-dive presenter schedule, and I write the steering-committee and awardee minutes. I keep the budgets in order too. My head-TA training in accounting gives me a solid grasp of financial records, and I use it to track project expenses and reimbursements across several funding sources.</p>
+    <div class="facts"><div><b>11</b><span>partner sites</span></div><div><b>Biweekly</b><span>WS2 + WS4 meetings I run</span></div><div><b>2</b><span>workstreams I coordinate</span></div></div>
+  </div>
+  <figure class="mapcard" aria-label="Map of the 11 ReCARDO partner sites">
+    <img class="logo" src="recardo-logo.png" alt="ReCARDO: Catalyzing Real-World Data, Accelerating Dementia Research" width="900" height="204">
+    <svg class="map" id="map" viewBox="0 0 540 312" role="img" aria-label="United States map with 11 ReCARDO sites; UTHealth Houston is the central hub"></svg>
+    <ol class="sites" id="sites"></ol>
+    <div class="lg"><span><i style="background:#1f4e79"></i>UT Austin, where I coordinate from</span><span><i style="background:#BF5700"></i>WS2 + WS4 sites</span><span><i style="background:#a9a49a"></i>Other ReCARDO sites</span></div><figcaption>The 11-site ReCARDO network. Animated lines run from UT Austin to the other WS2 + WS4 sites: UTHealth Houston (the network's central hub), Penn, Mayo Clinic and the University of Florida.</figcaption>
+  </figure>
+</div></section>
+
+<style>
+.ocard{margin:0;background:#fff;color:#22282d;border-radius:14px;padding:18px 18px 14px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(31,62,95,.14)}
+.ologo{display:block;width:min(330px,82%);height:auto;margin:2px auto 4px}
+.rings{display:block;width:100%;height:auto}
+.ost{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:6px;text-align:center}
+.ost b{display:block;font-family:"Libre Franklin";font-weight:800;font-size:clamp(20px,2.4vw,26px);color:#1f3e5f;line-height:1.1}.ost span{font-size:12.5px;color:#5d666d;line-height:1.3;display:block}
+.ocard figcaption{font-size:13px;color:#5d666d;margin-top:10px;border-top:1px solid #e3e0d8;padding-top:8px}
+.pulse{animation:pl 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pl{50%{opacity:.35}}
+.orole{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}.orole li{padding-left:22px;position:relative;max-width:60ch}.orole li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:#f2a51a}
+@media(max-width:520px){.ost{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band soft" id="ohdsi"><div class="wrap two">
+  <figure class="ocard" aria-label="OHDSI global network and where the Psychiatry NLP Study sits within it">
+    <img class="ologo" src="ohdsi-logo.png" alt="OHDSI: Observational Health Data Sciences and Informatics" width="700" height="177">
+    <svg class="rings" id="rings" viewBox="0 0 520 400" role="img" aria-label="Three nested rings: the global OHDSI community, its 40-plus workgroups, and at the centre the Psychiatry NLP Study with four data sources"></svg>
+    <div class="ost"><div><b>5,386</b><span>global collaborators</span></div><div><b>100+</b><span>countries</span></div><div><b>1.01B</b><span>unique patient records</span></div><div><b>40+</b><span>workgroups</span></div></div>
+    <figcaption>Network figures as listed on <a href="https://www.ohdsi.org/">ohdsi.org</a>, December 2026. The centre shows the data sources the study is working with or assessing.</figcaption>
+  </figure>
+  <div class="story">
+    <div class="kick">OHDSI</div>
+    <h2>Coordinating a study in a global open-science community</h2>
+    <p>Alongside ReCARDO, I coordinate the <b>OHDSI Psychiatry NLP Study</b>. <a href="https://www.ohdsi.org/">OHDSI</a> (Observational Health Data Sciences and Informatics) is a worldwide open-science collaboration whose members map health records to one shared model, the OMOP Common Data Model, so that the same study can run at many sites. Our study asks a clinical question: can we better predict when a diagnosis of major depressive disorder changes to bipolar disorder?</p>
+    <p>I took over coordination in December 2026. My role covers:</p>
+    <ul class="orole">
+      <li>Running the monthly meeting series on the third Friday, 3–4 p.m. CT, with its Teams link and channel</li>
+      <li>Writing the agendas and minutes that keep co-leads and sites aligned on the Medicare replication</li>
+      <li>Keeping study materials current, including the updated Linux Conda setup guide, so sites can run the package</li>
+      <li>Tracking data access across Epic Cosmos, the UT Health Intelligence Platform and MIMIC-III</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.chart{margin-top:30px;border:1px solid var(--line);border-radius:12px;padding:clamp(14px,2.4vw,24px);background:var(--bg)}
+.ck{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut)}.sw{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}.sw.a{background:var(--or)}.sw.c{background:#1f4e79;height:3px}
+.fig{position:relative;min-height:320px;margin-top:8px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.types span{font-size:14px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;background:var(--soft)}.types b{color:var(--or2);margin-right:5px}
+.src{font-size:13px;color:var(--mut);margin:10px 0 0}
+@media(max-width:600px){.fig{min-height:260px}}
+</style>
+<section class="band" id="rhythm"><div class="wrap">
+  <div class="story">
+    <div class="kick">Workload</div>
+    <h2>Steady output, with peaks around network meetings</h2>
+    <p>Across both networks the work is steady. The curve below comes from a single folder, my Overleaf documents from mid-November to December 4, 2026, plus one webinar deck: 23 pieces in about three weeks. Output spikes in the days around network meetings and seminars, when minutes, agendas and flyers all fall due together. The folder doesn't show the rest of the job: scheduling, budgets and reimbursements, website updates, seminar tech support and constant cross-site follow-up.</p>
+  </div>
+  <div class="chart">
+    <div class="ck"><span><i class="sw a"></i>Documents finished per day</span><span><i class="sw c"></i>Running total</span></div>
+    <div class="fig"><svg id="wsvg" role="img" aria-label="Documents per day from Nov 11 to Dec 4, 2026: 23 in total, peaking at 5 on Dec 2 and 3 on Nov 17"></svg></div>
+    <div class="types" id="types"></div>
+    <p class="src">Each file is dated by its last edit. Thanksgiving week (Nov 23–27) was a holiday break.</p>
+  </div>
+</div></section>
+
+<style>
+.bg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.bc{background:#3d4a54;border-radius:10px;padding:22px;border:1px solid #4c5a65;display:flex;flex-direction:column}
+.bc p{color:#d8dbd6;margin:8px 0 14px;font-size:15.5px;flex:1}
+.bc h3 a{color:#fff;text-decoration:none}.bc h3 a:hover{color:#f6a660;text-decoration:underline}
+.bc.lk{border-color:#BF5700}.bc .url{margin:12px 0 0;font-size:14.5px;font-weight:600;flex:none}
+.st{display:flex;flex-wrap:wrap;gap:6px}.st span{font-size:13px;background:#2a343b;border-radius:4px;padding:2px 8px;color:#e9e6dd}.st span.hi{background:#BF5700;color:#fff}
+@media(max-width:900px){.bg{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="visible"><div class="wrap">
+  <div class="story">
+    <div class="kick">Websites and communications</div>
+    <h2>Making research easy to find and follow</h2>
+    <p>Much of that output exists so that people can see the research. I write the minutes and flyers and pull together the slide decks that keep our work visible. I also build the websites myself. When the TEAM-AI Lab needed a website by a deadline and had no web team to build it, I designed and built it on my own in <b>two days</b>. I still maintain it today.</p>
+  </div>
+  <div class="bg" id="bg"></div>
+</div></section>
+
+<style>
+.pubs{display:grid;gap:14px;margin-top:26px}
+.pub{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.pub .v{font-family:"Libre Franklin";font-weight:700;font-size:14px;color:var(--or2)}
+.pub p{margin:2px 0 0;color:var(--mut);font-size:15px}
+@media(max-width:600px){.pub{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="research"><div class="wrap two" style="align-items:start">
+  <div class="story">
+    <div class="kick">Research</div>
+    <h2>Contributing to the research itself</h2>
+    <p>My computer science training lets me work inside projects, not just around them. In psychiatry research, I've validated clinical NLP annotations for psychiatric evaluation notes, and I help move the OHDSI study of transitions from depression to bipolar disorder toward a reproducible multi-site analysis. I'm also writing a review paper on AI in patient portals. Earlier, I co-authored published work on small language models and on what consumer reviews reveal about chronic pain.</p>
+    <p><a href="https://www.researchgate.net/scientific-contributions/Wanjing-Wang-2302818548">Full publication list on ResearchGate</a></p>
+  </div>
+  <div class="pubs">
+    <div class="pub"><div class="v">Psychiatry research</div><div><b>OHDSI Psychiatry NLP Study</b><p>From major depressive disorder to bipolar disorder: replicating a structured-data baseline, then adding NLP-derived scale scores from notes and flowsheets. <a href="https://github.com/ohdsi-studies/NLP-Psychiatry">Study repository</a></p></div></div>
+    <div class="pub"><div class="v">Review paper, in progress</div><div><b>AI in patient portals</b><p>A review of how AI is being used in patient portals.</p></div></div>
+    <div class="pub"><div class="v">ACM TIST</div><div><b>Survey of small language models</b><p>Co-authored review in ACM Transactions on Intelligent Systems and Technology. <a href="https://arxiv.org/abs/2411.03350">Read on arXiv</a></p></div></div>
+    <div class="pub"><div class="v">Frontiers in Digital Health</div><div><b>Chronic pain-related product reviews</b><p>Co-authored study that mines consumer reviews for pain-management insight.</p></div></div>
+    <div class="pub"><div class="v">Clinical NLP</div><div><b>Annotation validation for psychiatric evaluation notes</b><p>Validation of the clinical NLP annotations used to build and evaluate models.</p></div></div>
+  </div>
+</div></section>
+
+<style>
+.phone{width:170px;height:300px;margin:0 auto;border-radius:30px;background:#333F48;padding:12px;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.scr{height:100%;border-radius:20px;background:#f7f5f0;padding:14px 12px;display:flex;flex-direction:column;gap:8px}
+.scr .hd{height:10px;width:60%;border-radius:5px;background:#BF5700}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:4px}.cal i{aspect-ratio:1;border-radius:3px;background:#e3e0d8}.cal i.d{background:#BF5700}.cal i.h{background:#f0b07a}
+.scr .row{height:26px;border-radius:6px;background:#fff;border:1px solid #e3e0d8}
+#beyond .st span{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+</style>
+<section class="band soft" id="beyond"><div class="wrap two">
+  <div class="phone" aria-hidden="true"><div class="scr"><div class="hd"></div><div class="cal" id="cal"></div><div class="row"></div><div class="row"></div><div class="row"></div></div></div>
+  <div class="story">
+    <div class="kick">Outside work</div>
+    <h2>Building apps for fun</h2>
+    <p>In my spare time I build apps for communities I care about. My <b>group practice check-in app</b> is a cross-platform mobile app for a community study group, now at version 2.9.1 after 27 builds. It has daily check-ins, a calendar, running totals, a Q&amp;A board, an immersive reader and role-based admin permissions.</p>
+    <div class="st" style="margin-top:16px"><span>React Native / Expo</span><span>Supabase Realtime</span><span>iOS &amp; Android</span></div>
+  </div>
+</div></section>
+
+<style>
+.ct{background:#BF5700;color:#fff;text-align:center}
+.ct h2{color:#fff;max-width:24ch;margin:0 auto 14px}
+.ct p{color:#ffe6d1;margin:0 auto 22px;max-width:60ch}
+.ct .btns{justify-content:center}.ct .b1{background:#333F48}.ct .b2{border-color:#ffd2b0}
+.foot{font-size:13px;color:var(--mut);text-align:center;padding:18px}
+</style>
+<section class="band ct" id="contact"><div class="wrap">
+  <div class="kick" style="color:#ffe6d1">Contact</div>
+  <h2>An operator's discipline, an engineer's toolkit and a designer's eye</h2>
+  <p>That's what I bring to every project. I'm here to help our research run on time and be seen. wanjing.wang@austin.utexas.edu · Department of Quantitative &amp; Systems Health Sciences, Dell Medical School</p>
+  <div class="btns"><a class="btn b1" href="mailto:wanjing.wang@austin.utexas.edu">Email me</a><a class="btn b2" href="https://sites.utexas.edu/team-ai/people/">TEAM-AI Lab profile</a></div>
+</div></section>
+<div class="foot">© 2026 Wanjing (Carina) Wang</div>
+
+<script>
+{
+// Penn courses (no grades shown)
+document.getElementById('penn').innerHTML=["Natural Language Processing","Machine Learning for Data Science","Artificial Intelligence","Big Data Analytics","Data Structures & Software Design","Computer Systems","Systems Programming","Intro to Software Development"].map(c=>`<span class="chip">${c.replace('&','&amp;')}</span>`).join('');
+
+// ReCARDO map
+const P=(lat,lon)=>[12+(lon+125)*0.79*11.2,10+(49.6-lat)*11.2];
+const US=[[48.4,-124.7],[49,-123],[49,-95.2],[48,-89.5],[46.8,-92.1],[46.6,-90.4],[47.4,-87.9],[46.5,-84.6],[45.8,-84.7],[45.3,-83.4],[44,-83.3],[43,-82.4],[42.3,-83.1],[41.7,-83.5],[42,-80.5],[43.3,-79.1],[43.5,-76.5],[44.2,-76.2],[45,-74.7],[45,-71.5],[47.4,-69.2],[47.1,-67.8],[44.8,-66.95],[43.6,-70.2],[42.6,-70.6],[41.7,-70],[41.5,-71.1],[41.3,-72.9],[40.6,-74],[39.4,-74.4],[38.9,-74.9],[38.3,-75.1],[37.1,-75.9],[36.9,-76],[35.2,-75.5],[34.6,-76.5],[33.9,-78],[32.8,-79.9],[32,-80.9],[30.7,-81.4],[29,-80.9],[27,-80],[25.8,-80.1],[25.2,-80.4],[25.1,-81.1],[26,-81.7],[27.9,-82.7],[29.1,-82.8],[29.9,-84],[30.1,-85.4],[30.4,-86.5],[30.3,-88],[30.4,-89.2],[29.1,-89.2],[29.5,-91],[29.7,-93.8],[29.3,-94.8],[28,-96.9],[26.9,-97.4],[25.9,-97.2],[26.5,-99.1],[27.8,-99.5],[29.4,-101],[29.8,-102.4],[29,-103.2],[29.8,-104.5],[31,-105.5],[31.8,-106.5],[31.8,-108.2],[31.3,-108.2],[31.3,-111.1],[32.5,-114.8],[32.7,-117.1],[34,-118.5],[34.5,-120.6],[36.5,-121.9],[37.8,-122.5],[38.9,-123.7],[40.4,-124.4],[42,-124.2],[43.7,-124.2],[46.2,-124],[47.9,-124.6]];
+const SITES=[
+ ["UT Austin, Dell Medical School (my home)","Austin, TX",30.28,-97.73,"me"],
+ ["UTHealth Houston (network hub)","Houston, TX",29.71,-95.40,"ws"],
+ ["University of Pennsylvania","Philadelphia, PA",39.95,-75.19,"ws"],
+ ["Mayo Clinic","Rochester, MN",44.02,-92.47,"ws"],
+ ["University of Florida","Gainesville, FL",29.64,-82.35,"ws"],
+ ["UT San Antonio","San Antonio, TX",29.42,-98.49,"off"],
+ ["Rush University","Chicago, IL",41.87,-87.67,"off"],
+ ["Indiana University","Indianapolis, IN",39.77,-86.16,"off"],
+ ["Vanderbilt University","Nashville, TN",36.14,-86.80,"off"],
+ ["Univ. of Alabama at Birmingham","Birmingham, AL",33.50,-86.80,"off"],
+ ["University of Washington","Seattle, WA",47.65,-122.31,"off"]];
+const land=US.map(([a,o])=>P(a,o).map(v=>v.toFixed(1)).join(',')).join(' ');
+const [ox,oy]=P(30.28,-97.73);let still='',live='',pins='';
+SITES.forEach(([n,c,la,lo,k],i)=>{const [x,y]=P(la,lo);
+ if(i&&k!='off'){const mx=(x+ox)/2,my=Math.min(y,oy)-Math.hypot(x-ox,y-oy)*0.25,d=`M${ox.toFixed(1)},${oy.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}`;
+  live+=`<path d="${d}" fill="none" stroke="#e8c3a3" stroke-width="3"/><path class="flow" d="${d}" fill="none" stroke="#BF5700" stroke-width="2.4" style="animation-delay:${(-i*.4).toFixed(2)}s"/>`;}
+ const sml=k=='off'&&n.startsWith('UT San'),r=k=='me'?11:k=='off'?(sml?5:7):9,col=k=='me'?'#1f4e79':k=='ws'?'#BF5700':'#b5b0a5';
+ pins+=`<circle cx="${x.toFixed(1)}" cy="${(y+2).toFixed(1)}" r="${r}" fill="#000" opacity="${k=='off'?.08:.2}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${col}" stroke="#fff" stroke-width="1.6"/>`+(sml?'':`<text x="${x.toFixed(1)}" y="${(y+(k=='off'?3.2:3.6)).toFixed(1)}" text-anchor="middle" fill="#fff" font-size="${k=='off'?8.5:10}" font-weight="700" font-family="Libre Franklin,Arial">${i+1}</text>`);});
+const [sx,sy]=P(29.42,-98.49),[hx2,hy2]=P(29.71,-95.40);
+const call=`<path d="M${(ox-6).toFixed(1)},${(oy-8).toFixed(1)} L${(ox-40).toFixed(1)},${(oy-46).toFixed(1)}" stroke="#1f4e79" stroke-width="1"/><text x="${(ox-42).toFixed(1)}" y="${(oy-50).toFixed(1)}" text-anchor="end" font-size="11.5" font-weight="800" fill="#1f4e79" font-family="Libre Franklin,Arial">1 · UT Austin (start)</text><path d="M${(sx-4).toFixed(1)},${(sy+4).toFixed(1)} L${(sx-30).toFixed(1)},${(sy+30).toFixed(1)}" stroke="#a9a49a" stroke-width="1"/><text x="${(sx-32).toFixed(1)}" y="${(sy+40).toFixed(1)}" text-anchor="end" font-size="10.5" fill="#7a8086" font-family="Libre Franklin,Arial">6 · UT San Antonio</text><text x="${(hx2+12).toFixed(1)}" y="${(hy2+20).toFixed(1)}" font-size="11" font-weight="700" fill="#BF5700" font-family="Libre Franklin,Arial">2 · UTHealth Houston</text>`;
+document.getElementById('map').innerHTML=`<polygon points="${land}" fill="#e6e2d6" stroke="#b9b3a2" stroke-width="1.2" stroke-linejoin="round"/>${live}${pins}${call}`;
+document.getElementById('sites').innerHTML=SITES.map(([n,c,,,k],i)=>`<li class="${k}"><b>${i+1}</b><span>${n}, <span style="color:#6e747a;font-weight:400">${c}</span></span></li>`).join('');
+
+// OHDSI rings
+{const cx=260,cy=200;let g='';
+ g+=`<circle cx="${cx}" cy="${cy}" r="186" fill="#eef3f7" stroke="#c9d6e2"/><circle cx="${cx}" cy="${cy}" r="124" fill="#dfe8f0" stroke="#b6c7d8"/><circle cx="${cx}" cy="${cy}" r="64" fill="#1f3e5f"/>`;
+ // global collaborators as dots on outer ring
+ for(let i=0;i<46;i++){const a=i*2*Math.PI/46+((i*7)%5)*.03,rr=150+((i*13)%5)*7;g+=`<circle class="${i%6?'':'pulse'}" style="animation-delay:${-(i%6)*.5}s" cx="${(cx+rr*Math.cos(a)).toFixed(1)}" cy="${(cy+rr*Math.sin(a)).toFixed(1)}" r="${i%4?3:4.2}" fill="${i%3?'#7c98b3':'#f2a51a'}"/>`;}
+ // workgroups ring ticks
+ for(let i=0;i<20;i++){const a=i*2*Math.PI/20,r1=86,r2=110;g+=`<line x1="${(cx+r1*Math.cos(a)).toFixed(1)}" y1="${(cy+r1*Math.sin(a)).toFixed(1)}" x2="${(cx+r2*Math.cos(a)).toFixed(1)}" y2="${(cy+r2*Math.sin(a)).toFixed(1)}" stroke="#9fb3c7" stroke-width="2" stroke-linecap="round"/>`;}
+ g+=`<text x="${cx}" y="${cy-168}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="700" font-size="12.5" fill="#1f3e5f">Global OHDSI community</text>`;
+ g+=`<text x="${cx}" y="${cy-104}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="700" font-size="12" fill="#1f3e5f">40+ workgroups, incl. NLP</text>`;
+ g+=`<text x="${cx}" y="${cy-6}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="800" font-size="13" fill="#fff">Psychiatry</text><text x="${cx}" y="${cy+11}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="800" font-size="13" fill="#fff">NLP Study</text><text x="${cx}" y="${cy+28}" text-anchor="middle" font-size="10.5" fill="#f2c46b" font-family="Open Sans,Arial">I coordinate</text>`;
+ const src=[["Medicare",-150],["Epic Cosmos",-30],["UT HIP",30],["MIMIC-III",150]];
+ src.forEach(([t,deg])=>{const a=deg*Math.PI/180,x=cx+(deg<0&&deg>-90||deg>0&&deg<90?1:-1)*205,y=cy+(Math.abs(deg)>90?(deg<0?-1:1)*0:0)+(deg==-150?-118:deg==-30?-118:deg==30?118:118);
+  const ex=cx+64*Math.cos(a),ey=cy+64*Math.sin(a),lx=x,ly=y;
+  g+=`<path d="M${ex.toFixed(1)},${ey.toFixed(1)} L${lx.toFixed(1)},${ly.toFixed(1)}" stroke="#f2a51a" stroke-width="1.6" stroke-dasharray="3 4"/>`;
+  g+=`<rect x="${(lx-46).toFixed(1)}" y="${(ly-13).toFixed(1)}" width="92" height="26" rx="13" fill="#fff" stroke="#f2a51a" stroke-width="1.6"/><text x="${lx.toFixed(1)}" y="${(ly+4.5).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="#1f3e5f" font-family="Libre Franklin,Arial">${t}</text>`;});
+ document.getElementById('rings').innerHTML=g;}
+
+// Workload curve
+const D=[["Nov 11",1],["Nov 12",1],["Nov 13",0],["Nov 14",1],["Nov 15",0],["Nov 16",0],["Nov 17",3],["Nov 18",1],["Nov 19",2],["Nov 20",1],["Nov 21",0],["Nov 22",0],["Nov 23",0],["Nov 24",0],["Nov 25",0],["Nov 26",0],["Nov 27",0],["Nov 28",0],["Nov 29",0],["Nov 30",2],["Dec 1",1],["Dec 2",5],["Dec 3",4],["Dec 4",1]];
+document.getElementById('types').innerHTML=[["11","minutes &amp; agendas"],["6","flyers &amp; brochures"],["2","funding calls"],["1","newsletter"],["1","webinar deck"],["2","recommendation letters"]].map(([n,t])=>`<span><b>${n}</b>${t}</span>`).join('');
+const sv=document.getElementById('wsvg');
+const drawW=()=>{const W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;const sm=W<520;
+ const L=sm?26:34,R=sm?30:40,T=24,B=30,iw=W-L-R,ih=H-T-B,n=D.length,mxD=5,tot=23;
+ const X=i=>L+i*iw/(n-1),Y=v=>T+ih-v/mxD*ih,Yc=v=>T+ih-v/tot*ih;
+ let cum=0;const C=D.map(d=>cum+=d[1]);const pts=D.map((d,i)=>[X(i),Y(d[1])]);
+ const curve=p=>{let d=`M${p[0][0]},${p[0][1]}`;for(let i=0;i<p.length-1;i++){const p0=p[i-1]||p[i],p1=p[i],p2=p[i+1],p3=p[i+2]||p2;const c1x=p1[0]+(p2[0]-p0[0])/6,c1y=Math.min(T+ih,p1[1]+(p2[1]-p0[1])/6),c2x=p2[0]-(p3[0]-p1[0])/6,c2y=Math.min(T+ih,p2[1]-(p3[1]-p1[1])/6);d+=` C${c1x.toFixed(1)},${c1y.toFixed(1)} ${c2x.toFixed(1)},${c2y.toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;}return d;};
+ const line=curve(pts),area=line+` L${X(n-1)},${T+ih} L${X(0)},${T+ih} Z`;
+ const cl=C.map((v,i)=>`${i?'L':'M'}${X(i).toFixed(1)},${Yc(v).toFixed(1)}`).join(' ');
+ let g='';
+ for(let v=0;v<=5;v++){g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/>`;if(!sm||v%5==0)g+=`<text x="${L-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="var(--mut)">${v}</text>`;}
+ g+=`<rect x="${X(12)}" y="${T}" width="${X(16)-X(12)}" height="${ih}" fill="var(--soft)"/><text x="${(X(12)+X(16))/2}" y="${T+16}" text-anchor="middle" font-size="12" fill="var(--mut)">${sm?'Holiday':'Thanksgiving break'}</text>`;
+ (sm?[0,6,13,19,23]:[0,3,6,9,12,15,19,21,23]).forEach(i=>g+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mut)">${D[i][0]}</text>`);
+ g+=`<defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BF5700" stop-opacity=".55"/><stop offset="1" stop-color="#BF5700" stop-opacity=".05"/></linearGradient></defs>`;
+ g+=`<path d="${area}" fill="url(#wg)"/><path d="${line}" fill="none" stroke="#BF5700" stroke-width="2.6"/><path d="${cl}" fill="none" stroke="#1f4e79" stroke-width="2" opacity=".85"/>`;
+ g+=`<circle cx="${X(n-1)}" cy="${Yc(tot)}" r="4.5" fill="#1f4e79"/><text x="${X(n-1)-8}" y="${Yc(tot)-10}" text-anchor="end" font-size="13" font-weight="700" fill="#1f4e79">${tot} total</text>`;
+ [[21,'5 on Dec 2'],[6,'3 on Nov 17']].forEach(([i,t])=>{g+=`<circle cx="${X(i)}" cy="${Y(D[i][1])}" r="4.5" fill="#BF5700" stroke="var(--bg)" stroke-width="2"/>`;if(!sm||i==21)g+=`<text x="${X(i)}" y="${Y(D[i][1])-10}" text-anchor="${i==21?'end':'middle'}" font-size="13" font-weight="700" fill="var(--or2)">${t}</text>`;});
+ sv.innerHTML=g;};
+const ro=new ResizeObserver(drawW);ro.observe(sv);
+
+// Built things
+const built=[
+ ["TEAM-AI Lab website","https://sites.utexas.edu/team-ai/","Designed and built on my own in two days, with no web-team support, so the lab could launch on deadline. I still maintain it: people, research, service lines and contact.",[["Solo build",1],["Built in 2 days",1],["UT Sites"],["Ongoing maintenance"]]],
+ ["TMC AI Summit website","https://tmc-ai-summit.org/","Built at UTHealth Houston for the Texas Medical Center AI Summit.",[["Event web"],["Information design"]]],
+ ["A document system for two organizations","","Reusable LaTeX templates for minutes, flyers, newsletters and RFAs, with shared colours, type and QR codes, so ReCARDO and Dept Q materials look consistent and go out fast.",[["LaTeX / Overleaf"],["TikZ"],["Brand consistency"]]]];
+document.getElementById('bg').innerHTML=built.map(([t,u,p,s])=>`<div class="bc${u?' lk':''}"><h3>${u?`<a href="${u}">${t} ↗</a>`:t}</h3><p>${p}</p><div class="st">${s.map(([x,h])=>`<span${h?' class="hi"':''}>${x}</span>`).join('')}</div>${u?`<p class="url"><a href="${u}">${u.replace('https://','').replace(/\/$/,'')}</a></p>`:''}</div>`).join('');
+
+// Phone calendar
+document.getElementById('cal').innerHTML=Array.from({length:28},(_,i)=>`<i class="${[1,2,3,5,6,8,9,10,12,13,15,16,17,19,20,22,23].includes(i)?'d':[4,11,18].includes(i)?'h':''}"></i>`).join('');
+}
+</script>
+</body>
+</html>
