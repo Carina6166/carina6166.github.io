@@ -322,12 +322,22 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
 .ct h2{color:#fff;max-width:24ch;margin:0 auto 14px}
 .ct p{color:#ffe6d1;margin:0 auto 22px;max-width:60ch}
 .ct .btns{justify-content:center}.ct .b1{background:#333F48}.ct .b2{border-color:#ffd2b0}
+.orgs{display:flex;align-items:center;justify-content:center;gap:clamp(18px,4vw,44px);flex-wrap:wrap;margin:6px auto 30px;padding:clamp(18px,3vw,28px) clamp(22px,4vw,48px);background:#fff;border:1px solid #eadfd2;border-radius:18px;box-shadow:0 14px 36px rgba(191,87,0,.1);width:fit-content;max-width:100%}
+.org{display:block;border-radius:8px;transition:transform .2s}.org:hover{transform:translateY(-2px)}
+.org img{display:block;height:clamp(72px,9vw,104px);width:auto;max-width:100%}
+.osep{width:1px;align-self:stretch;background:linear-gradient(transparent,#e3c7a8,transparent)}
+@media(max-width:600px){.osep{display:none}.orgs{flex-direction:column;gap:14px}}
 .foot{font-size:13px;color:var(--mut);text-align:center;padding:18px}
 </style>
 <section class="band ct" id="contact"><div class="wrap">
-  <div class="kick" style="color:#ffe6d1">Contact</div>
+  <div class="kick">Contact</div>
   <h2>An operator's discipline, an engineer's toolkit and a designer's eye</h2>
-  <p>That's what I bring to every project. I'm here to help our research run on time and be seen. wanjing.wang@austin.utexas.edu · Department of Quantitative &amp; Systems Health Sciences, Dell Medical School</p>
+  <p>That's what I bring to every project. I'm here to help our research run on time and be seen.</p>
+  <div class="orgs" aria-label="Affiliations">
+    <a class="org" href="https://dellmed.utexas.edu/units/department-of-quantitative-and-systems-health-sciences"><img src="deptq-logo.png" alt="The University of Texas at Austin, Department of Quantitative and Systems Health Sciences, Dell Medical School" width="1014" height="369"></a>
+    <span class="osep" aria-hidden="true"></span>
+    <a class="org" href="https://sites.utexas.edu/team-ai/"><img src="team-ai-logo.png" alt="TEAM-AI Lab: Translational AI Excellence and Applications in Medicine" width="1281" height="444"></a>
+  </div>
   <div class="btns"><a class="btn b1" href="mailto:wanjing.wang@austin.utexas.edu">Email me</a><a class="btn b2" href="https://sites.utexas.edu/team-ai/people/">TEAM-AI Lab profile</a></div>
 </div></section>
 <div class="foot">© 2026 Wanjing (Carina) Wang</div>
