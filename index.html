@@ -68,15 +68,15 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
       <div class="btns"><a class="btn b1" href="#roots">About my work</a><a class="btn b2" href="#contact">Get in touch</a></div>
     </div>
     <svg class="path" viewBox="0 0 520 440" role="img" aria-label="A path with three milestones: Rutgers Business School 2015, University of Pennsylvania 2024, and Dell Medical School today">
-      <path d="M60 390 C 160 390, 150 270, 250 260 S 360 200, 330 130 S 420 50, 470 52" fill="none" stroke="#4c5a65" stroke-width="16" stroke-linecap="round"/>
-      <path class="walk" d="M60 390 C 160 390, 150 270, 250 260 S 360 200, 330 130 S 420 50, 470 52" fill="none" stroke="#f6a660" stroke-width="3" stroke-linecap="round"/>
+      <path d="M60 390 C 160 390, 150 270, 250 260 S 360 200, 330 130 S 420 50, 470 52" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="16" stroke-linecap="round"/>
+      <path class="walk" d="M60 390 C 160 390, 150 270, 250 260 S 360 200, 330 130 S 420 50, 470 52" fill="none" stroke="#fff3e0" stroke-width="3" stroke-linecap="round"/>
       <g font-family="Libre Franklin,Arial">
         <ellipse cx="60" cy="404" rx="24" ry="6" fill="#000" opacity=".25"/><circle cx="60" cy="390" r="20" fill="#D6D2C4"/><circle cx="60" cy="390" r="8" fill="#333F48"/>
-        <text x="94" y="384" fill="#fff" font-size="17" font-weight="800">2015 · Rutgers Business School</text><text x="94" y="404" fill="#c9c4b4" font-size="14">Supply chain, operations and SQL</text>
+        <text x="94" y="384" fill="#fff" font-size="17" font-weight="800">2015 · Rutgers Business School</text><text x="94" y="404" fill="#ffe7cc" font-size="14">Supply chain, operations and SQL</text>
         <ellipse cx="250" cy="274" rx="24" ry="6" fill="#000" opacity=".25"/><circle cx="250" cy="260" r="20" fill="#D6D2C4"/><circle cx="250" cy="260" r="8" fill="#333F48"/>
-        <text x="282" y="282" fill="#fff" font-size="17" font-weight="800">2024 · Penn Engineering</text><text x="282" y="302" fill="#c9c4b4" font-size="14">Computer science, NLP and AI</text>
-        <ellipse cx="470" cy="68" rx="28" ry="7" fill="#000" opacity=".25"/><circle cx="470" cy="52" r="26" fill="#BF5700"/><circle cx="470" cy="52" r="26" fill="none" stroke="#f6a660" stroke-width="2"/><path d="M459 52l8 8 14-16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="436" y="112" text-anchor="end" fill="#fff" font-size="17" font-weight="800">Now · Dell Medical School</text><text x="436" y="132" text-anchor="end" fill="#c9c4b4" font-size="14">Coordinating ReCARDO and CPRIT research</text>
+        <text x="282" y="282" fill="#fff" font-size="17" font-weight="800">2024 · Penn Engineering</text><text x="282" y="302" fill="#ffe7cc" font-size="14">Computer science, NLP and AI</text>
+        <ellipse cx="470" cy="68" rx="28" ry="7" fill="#000" opacity=".25"/><circle cx="470" cy="52" r="26" fill="#BF5700"/><circle cx="470" cy="52" r="26" fill="none" stroke="#fff" stroke-width="2"/><path d="M459 52l8 8 14-16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="436" y="112" text-anchor="end" fill="#fff" font-size="17" font-weight="800">Now · Dell Medical School</text><text x="436" y="132" text-anchor="end" fill="#ffe7cc" font-size="14">Coordinating ReCARDO and CPRIT research</text>
       </g>
     </svg>
   </div>
@@ -130,7 +130,7 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
 .sites{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 14px;font-size:13px;line-height:1.35}
 .sites li{display:flex;gap:7px;align-items:baseline}
 .sites b{flex:none;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#333F48;color:#fff;font-size:10.5px;font-family:"Libre Franklin"}
-.sites .ws b{background:#BF5700}.sites .me b{background:#1f4e79}
+.sites .ws b{background:#BF5700}.sites .me b{background:#005f86}
 .lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;margin-top:8px;color:#4a525a}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 .sites li.ws{font-weight:600}.sites li.off{color:#7a8086}.sites li.off b{background:#b5b0a5}
 .mapcard figcaption{font-size:13px;color:#5d666d;margin-top:10px;border-top:1px solid #e3e0d8;padding-top:8px}
@@ -149,7 +149,7 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
   <figure class="mapcard" aria-label="Map of the 11 ReCARDO partner sites">
     <svg class="map" id="map" viewBox="0 0 540 312" role="img" aria-label="United States map with 11 ReCARDO sites; UTHealth Houston is the central hub"></svg>
     <ol class="sites" id="sites"></ol>
-    <div class="lg"><span><i style="background:#1f4e79"></i>UT Austin, where I coordinate from</span><span><i style="background:#BF5700"></i>WS2 + WS4 sites</span><span><i style="background:#a9a49a"></i>Other ReCARDO sites</span></div><figcaption>The 11-site ReCARDO network. Animated lines run from UT Austin to the other WS2 + WS4 sites: UTHealth Houston (the network's central hub), Penn, Mayo Clinic and the University of Florida.</figcaption>
+    <div class="lg"><span><i style="background:#005f86"></i>UT Austin, where I coordinate from</span><span><i style="background:#BF5700"></i>WS2 + WS4 sites</span><span><i style="background:#a9a49a"></i>Other ReCARDO sites</span></div><figcaption>The 11-site ReCARDO network. Animated lines run from UT Austin to the other WS2 + WS4 sites: UTHealth Houston (the network's central hub), Penn, Mayo Clinic and the University of Florida.</figcaption>
   </figure>
 </div></section>
 
@@ -157,11 +157,11 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
 .ocard{margin:0;background:#fff;color:#22282d;border-radius:14px;padding:18px 18px 14px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(31,62,95,.14)}
 .rings{display:block;width:100%;height:auto}
 .ost{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px;text-align:center}
-.ost b{display:block;font-family:"Libre Franklin";font-weight:800;font-size:clamp(18px,2.2vw,23px);color:#5b2a86;line-height:1.15}.ost span{font-size:12.5px;color:#5d666d;line-height:1.3;display:block}
+.ost b{display:block;font-family:"Libre Franklin";font-weight:800;font-size:clamp(18px,2.2vw,23px);color:#005f86;line-height:1.15}.ost span{font-size:12.5px;color:#5d666d;line-height:1.3;display:block}
 .ocard figcaption{font-size:13px;color:#5d666d;margin-top:10px;border-top:1px solid #e3e0d8;padding-top:8px}
 .pulse{animation:pl 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pl{50%{opacity:.35}}
 .orole{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}.orole li{padding-left:22px;position:relative;max-width:60ch}.orole li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:#BF5700}
-.ckick{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin-bottom:16px;font-family:"Libre Franklin";color:#22282d}.ckick b{font-size:22px;font-weight:800;letter-spacing:.5px;color:#5b2a86}.ckick span{font-size:12.5px;line-height:1.25;color:#5d666d;max-width:16em}
+.ckick{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin-bottom:16px;font-family:"Libre Franklin";color:#22282d}.ckick b{font-size:22px;font-weight:800;letter-spacing:.5px;color:#005f86}.ckick span{font-size:12.5px;line-height:1.25;color:#5d666d;max-width:16em}
 @media(max-width:520px){.ost{grid-template-columns:1fr}}
 </style>
 <section class="band soft" id="cprit"><div class="wrap two">
@@ -185,7 +185,7 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
 
 <style>
 .chart{margin-top:30px;border:1px solid var(--line);border-radius:12px;padding:clamp(14px,2.4vw,24px);background:var(--bg)}
-.ck{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut)}.sw{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}.sw.a{background:var(--or)}.sw.c{background:#1f4e79;height:3px}
+.ck{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mut)}.sw{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}.sw.a{background:var(--or)}.sw.c{background:#005f86;height:3px}
 .fig{position:relative;min-height:320px;margin-top:8px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .types{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.types span{font-size:14px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;background:var(--soft)}.types b{color:var(--or2);margin-right:5px}
 .src{font-size:13px;color:var(--mut);margin:10px 0 0}
@@ -276,11 +276,11 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
   <div class="story">
     <div class="kick">Research</div>
     <h2>Contributing to the research itself</h2>
-    <p>My computer science training lets me work inside projects, not just around them. I've validated clinical NLP annotations across a range of clinical notes, including hematologic cancer, which are used to build and evaluate models. I've also co-authored published work on small language models and on what consumer reviews reveal about chronic pain.</p>
+    <p>My computer science training lets me work inside projects, not just around them. I've validated clinical NLP annotations across a range of clinical notes, including sarcoma, which are used to build and evaluate models. I've also co-authored published work on small language models and on what consumer reviews reveal about chronic pain.</p>
     <p><a href="https://www.researchgate.net/scientific-contributions/Wanjing-Wang-2302818548">Full publication list on ResearchGate</a></p>
   </div>
   <div class="pubs">
-    <div class="pub"><div class="v">Clinical NLP</div><div><b>Clinical NLP annotation validation</b><p>Validating annotations across clinical note types, including hematologic cancer, that are used to build and evaluate NLP models.</p></div></div>
+    <div class="pub"><div class="v">Clinical NLP</div><div><b>Clinical NLP annotation validation</b><p>Validating annotations across clinical note types, including sarcoma, that are used to build and evaluate NLP models.</p></div></div>
     <div class="pub"><div class="v">ACM TIST</div><div><b>Survey of small language models</b><p>Co-authored review in ACM Transactions on Intelligent Systems and Technology. <a href="https://arxiv.org/abs/2411.03350">Read on arXiv</a></p></div></div>
     <div class="pub"><div class="v">Frontiers in Digital Health</div><div><b>Chronic pain-related product reviews</b><p>Co-authored study that mines consumer reviews for pain-management insight.</p></div></div>
   </div>
@@ -308,10 +308,10 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
     <h2>Exploring the world outside, and the quiet within</h2>
     <p>Away from my desk I travel, read, listen to music and meditate. My favorite place is a river like the Frio at Garner State Park, sitting still among the autumn cypress trees. Exploring nature and finding inner calm go together for me, and that calm is a large part of why I can stay steady when deadlines pile up.</p>
     <div class="hb">
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="#9fd3c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-12 4 7 3-4 5 9z"/><circle cx="17" cy="6" r="2"/></svg><b>Travel</b><span>State parks, rivers and new cities</span></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="#9fd3c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg><b>Reading</b><span>Books that widen how I see things</span></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="#9fd3c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><b>Music</b><span>The soundtrack to focus and rest</span></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="#9fd3c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v5M5 17c2-1 4-4 7-4s5 3 7 4M4 20h16"/></svg><b>Meditation</b><span>A daily practice of stillness and clarity</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#BF5700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l6-12 4 7 3-4 5 9z"/><circle cx="17" cy="6" r="2"/></svg><b>Travel</b><span>State parks, rivers and new cities</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#BF5700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z"/></svg><b>Reading</b><span>Books that widen how I see things</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#BF5700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><b>Music</b><span>The soundtrack to focus and rest</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#BF5700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v5M5 17c2-1 4-4 7-4s5 3 7 4M4 20h16"/></svg><b>Meditation</b><span>A daily practice of stillness and clarity</span></div>
     </div>
     <p style="font-size:15px">I also build things for fun. My <b>group practice check-in app</b> is a cross-platform mobile app (React Native, Expo and Supabase) for a community study group. It's now at version 2.9.1 after 27 builds.</p>
   </div>
@@ -332,6 +332,32 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
 </div></section>
 <div class="foot">© 2026 Wanjing (Carina) Wang</div>
 
+<style>
+/* Soft UT theme: white and warm cream grounds, burnt orange #BF5700 as the accent, charcoal #333F48 text */
+.nav{background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:3px solid #BF5700}
+.nav b{color:#BF5700}.nav a{color:#333F48}.nav a:hover{color:#BF5700}
+.dark,.hero{background:radial-gradient(55% 80% at 92% 8%,rgba(248,151,31,.16),transparent 65%),linear-gradient(180deg,#fffaf4,#fdf3e7);color:#333F48}
+.dark .kick,.hero .kick{color:#BF5700}.dark h2,.hero h1{color:#333F48;text-shadow:none}
+.dark .story p,.hero .story p{color:#4a545c}.dark a{color:#BF5700}
+.hero .t{color:#333F48}.hero .t span{color:#BF5700}
+.who img{border-color:#fff;box-shadow:0 8px 22px rgba(191,87,0,.18)}
+.b1{background:#BF5700;color:#fff!important}.b2{border-color:#333F48;color:#333F48!important}
+.btn:focus-visible,.nav a:focus-visible{outline-color:#BF5700}
+.path>path:first-of-type{stroke:rgba(191,87,0,.14)}.path .walk{stroke:#BF5700}
+.path text{stroke:none}.path text[font-weight="800"]{fill:#333F48}.path text:not([font-weight]){fill:#6b737a}
+.facts div b{color:#BF5700}.facts div span{color:#5d666d}
+.mapcard{box-shadow:0 12px 30px rgba(191,87,0,.12)}
+.bc{background:#fff;border-color:#eadfd2;box-shadow:0 6px 18px rgba(191,87,0,.06)}.bc.lk{border-color:#BF5700}
+.bc p{color:#5d666d}.bc h3,.bc h3 a{color:#333F48}.bc h3 a:hover{color:#BF5700}.bc a{color:#BF5700}
+.st span{background:#f6efe6;color:#333F48}.st span.hi{background:#BF5700;color:#fff}
+.fb[aria-pressed=true]{background:#BF5700;border-color:#BF5700}
+.ct{background:radial-gradient(60% 120% at 88% 0%,rgba(248,151,31,.18),transparent 62%),#fdf3e7;color:#333F48}
+.ct .kick{color:#BF5700!important}.ct h2{color:#333F48}.ct p{color:#4a545c}
+.ct .b1{background:#BF5700;color:#fff!important}.ct .b2{border-color:#333F48;color:#333F48!important}
+#beyond{background:linear-gradient(160deg,#fffaf4,#fbeedd);color:#333F48}
+#beyond .kick{color:#BF5700}#beyond h2{color:#333F48}#beyond .story p{color:#4a545c}
+.hb div{background:#fff;border-color:#eadfd2}.hb b{color:#333F48}.hb span{color:#5d666d}
+</style>
 <script>
 {
 // Penn courses (no grades shown)
@@ -357,23 +383,23 @@ const [ox,oy]=P(30.28,-97.73);let still='',live='',pins='';
 SITES.forEach(([n,c,la,lo,k],i)=>{const [x,y]=P(la,lo);
  if(i&&k!='off'){const mx=(x+ox)/2,my=Math.min(y,oy)-Math.hypot(x-ox,y-oy)*0.25,d=`M${ox.toFixed(1)},${oy.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}`;
   live+=`<path d="${d}" fill="none" stroke="#e8c3a3" stroke-width="3"/><path class="flow" d="${d}" fill="none" stroke="#BF5700" stroke-width="2.4" style="animation-delay:${(-i*.4).toFixed(2)}s"/>`;}
- const sml=k=='off'&&n.startsWith('UT San'),r=k=='me'?11:k=='off'?(sml?5:7):9,col=k=='me'?'#1f4e79':k=='ws'?'#BF5700':'#b5b0a5';
+ const sml=k=='off'&&n.startsWith('UT San'),r=k=='me'?11:k=='off'?(sml?5:7):9,col=k=='me'?'#005f86':k=='ws'?'#BF5700':'#b5b0a5';
  pins+=`<circle cx="${x.toFixed(1)}" cy="${(y+2).toFixed(1)}" r="${r}" fill="#000" opacity="${k=='off'?.08:.2}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${col}" stroke="#fff" stroke-width="1.6"/>`+(sml?'':`<text x="${x.toFixed(1)}" y="${(y+(k=='off'?3.2:3.6)).toFixed(1)}" text-anchor="middle" fill="#fff" font-size="${k=='off'?8.5:10}" font-weight="700" font-family="Libre Franklin,Arial">${i+1}</text>`);});
 const [sx,sy]=P(29.42,-98.49),[hx2,hy2]=P(29.71,-95.40);
-const call=`<path d="M${(ox-6).toFixed(1)},${(oy-8).toFixed(1)} L${(ox-40).toFixed(1)},${(oy-46).toFixed(1)}" stroke="#1f4e79" stroke-width="1"/><text x="${(ox-42).toFixed(1)}" y="${(oy-50).toFixed(1)}" text-anchor="end" font-size="11.5" font-weight="800" fill="#1f4e79" font-family="Libre Franklin,Arial">1 · UT Austin (start)</text><path d="M${(sx-4).toFixed(1)},${(sy+4).toFixed(1)} L${(sx-30).toFixed(1)},${(sy+30).toFixed(1)}" stroke="#a9a49a" stroke-width="1"/><text x="${(sx-32).toFixed(1)}" y="${(sy+40).toFixed(1)}" text-anchor="end" font-size="10.5" fill="#7a8086" font-family="Libre Franklin,Arial">6 · UT San Antonio</text><text x="${(hx2+12).toFixed(1)}" y="${(hy2+20).toFixed(1)}" font-size="11" font-weight="700" fill="#BF5700" font-family="Libre Franklin,Arial">2 · UTHealth Houston</text>`;
+const call=`<path d="M${(ox-6).toFixed(1)},${(oy-8).toFixed(1)} L${(ox-40).toFixed(1)},${(oy-46).toFixed(1)}" stroke="#005f86" stroke-width="1"/><text x="${(ox-42).toFixed(1)}" y="${(oy-50).toFixed(1)}" text-anchor="end" font-size="11.5" font-weight="800" fill="#005f86" font-family="Libre Franklin,Arial">1 · UT Austin (start)</text><path d="M${(sx-4).toFixed(1)},${(sy+4).toFixed(1)} L${(sx-30).toFixed(1)},${(sy+30).toFixed(1)}" stroke="#a9a49a" stroke-width="1"/><text x="${(sx-32).toFixed(1)}" y="${(sy+40).toFixed(1)}" text-anchor="end" font-size="10.5" fill="#7a8086" font-family="Libre Franklin,Arial">6 · UT San Antonio</text><text x="${(hx2+12).toFixed(1)}" y="${(hy2+20).toFixed(1)}" font-size="11" font-weight="700" fill="#BF5700" font-family="Libre Franklin,Arial">2 · UTHealth Houston</text>`;
 document.getElementById('map').innerHTML=`<polygon points="${land}" fill="#e6e2d6" stroke="#b9b3a2" stroke-width="1.2" stroke-linejoin="round"/>${live}${pins}${call}`;
 document.getElementById('sites').innerHTML=SITES.map(([n,c,,,k],i)=>`<li class="${k}"><b>${i+1}</b><span>${n}, <span style="color:#6e747a;font-weight:400">${c}</span></span></li>`).join('');
 
 // CPRIT rings
 {const cx=260,cy=200;let g='';
- g+=`<circle cx="${cx}" cy="${cy}" r="186" fill="#f3eef8" stroke="#d9cbe6"/><circle cx="${cx}" cy="${cy}" r="124" fill="#e8def2" stroke="#cdb9e0"/><circle cx="${cx}" cy="${cy}" r="64" fill="#5b2a86"/>`;
- for(let i=0;i<46;i++){const a=i*2*Math.PI/46+((i*7)%5)*.03,rr=150+((i*13)%5)*7;g+=`<circle class="${i%6?'':'pulse'}" style="animation-delay:${-(i%6)*.5}s" cx="${(cx+rr*Math.cos(a)).toFixed(1)}" cy="${(cy+rr*Math.sin(a)).toFixed(1)}" r="${i%4?3:4.2}" fill="${i%3?'#a58cc2':'#BF5700'}"/>`;}
- for(let i=0;i<20;i++){const a=i*2*Math.PI/20,r1=86,r2=110;g+=`<line x1="${(cx+r1*Math.cos(a)).toFixed(1)}" y1="${(cy+r1*Math.sin(a)).toFixed(1)}" x2="${(cx+r2*Math.cos(a)).toFixed(1)}" y2="${(cy+r2*Math.sin(a)).toFixed(1)}" stroke="#b49fcf" stroke-width="2" stroke-linecap="round"/>`;}
- g+=`<text x="${cx}" y="${cy-168}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="700" font-size="12.5" fill="#3d1d5a">CPRIT: cancer research across Texas</text>`;
- g+=`<text x="${cx}" y="${cy-104}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="700" font-size="12" fill="#3d1d5a">CPRIT Scholars recruitment</text>`;
- g+=`<text x="${cx}" y="${cy-6}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="800" font-size="13" fill="#fff">Dr. Liu's</text><text x="${cx}" y="${cy+11}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="800" font-size="13" fill="#fff">program</text><text x="${cx}" y="${cy+28}" text-anchor="middle" font-size="10.5" fill="#f6c39a" font-family="Open Sans,Arial">I support</text>`;
+ g+=`<circle cx="${cx}" cy="${cy}" r="186" fill="#eef5f8" stroke="#c6dbe5"/><circle cx="${cx}" cy="${cy}" r="124" fill="#dcebf1" stroke="#a9c8d6"/><circle cx="${cx}" cy="${cy}" r="64" fill="#005f86"/>`;
+ for(let i=0;i<46;i++){const a=i*2*Math.PI/46+((i*7)%5)*.03,rr=150+((i*13)%5)*7;g+=`<circle class="${i%6?'':'pulse'}" style="animation-delay:${-(i%6)*.5}s" cx="${(cx+rr*Math.cos(a)).toFixed(1)}" cy="${(cy+rr*Math.sin(a)).toFixed(1)}" r="${i%4?3:4.2}" fill="${i%3?'#7fa9bd':'#BF5700'}"/>`;}
+ for(let i=0;i<20;i++){const a=i*2*Math.PI/20,r1=86,r2=110;g+=`<line x1="${(cx+r1*Math.cos(a)).toFixed(1)}" y1="${(cy+r1*Math.sin(a)).toFixed(1)}" x2="${(cx+r2*Math.cos(a)).toFixed(1)}" y2="${(cy+r2*Math.sin(a)).toFixed(1)}" stroke="#8fb3c4" stroke-width="2" stroke-linecap="round"/>`;}
+ g+=`<text x="${cx}" y="${cy-168}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="700" font-size="12.5" fill="#00415c">CPRIT: cancer research across Texas</text>`;
+ g+=`<text x="${cx}" y="${cy-104}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="700" font-size="12" fill="#00415c">CPRIT Scholars recruitment</text>`;
+ g+=`<text x="${cx}" y="${cy-6}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="800" font-size="13" fill="#fff">Dr. Liu's</text><text x="${cx}" y="${cy+11}" text-anchor="middle" font-family="Libre Franklin,Arial" font-weight="800" font-size="13" fill="#fff">program</text><text x="${cx}" y="${cy+28}" text-anchor="middle" font-size="10.5" fill="#ffd600" font-family="Open Sans,Arial">I support</text>`;
  [["Health data science",-150,-118],["Artificial intelligence",-30,-118],["Clinical NLP",150,118],["Informatics for care",30,118]].forEach(([t,deg,dy])=>{const a=deg*Math.PI/180,lx=cx+(Math.abs(deg)<90?1:-1)*192,ly=cy+dy,ex=cx+64*Math.cos(a),ey=cy+64*Math.sin(a);
-  g+=`<path d="M${ex.toFixed(1)},${ey.toFixed(1)} L${lx.toFixed(1)},${ly.toFixed(1)}" stroke="#BF5700" stroke-width="1.6" stroke-dasharray="3 4"/><rect x="${(lx-64).toFixed(1)}" y="${(ly-13).toFixed(1)}" width="128" height="26" rx="13" fill="#fff" stroke="#BF5700" stroke-width="1.6"/><text x="${lx.toFixed(1)}" y="${(ly+4.5).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="#3d1d5a" font-family="Libre Franklin,Arial">${t}</text>`;});
+  g+=`<path d="M${ex.toFixed(1)},${ey.toFixed(1)} L${lx.toFixed(1)},${ly.toFixed(1)}" stroke="#BF5700" stroke-width="1.6" stroke-dasharray="3 4"/><rect x="${(lx-64).toFixed(1)}" y="${(ly-13).toFixed(1)}" width="128" height="26" rx="13" fill="#fff" stroke="#BF5700" stroke-width="1.6"/><text x="${lx.toFixed(1)}" y="${(ly+4.5).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="#00415c" font-family="Libre Franklin,Arial">${t}</text>`;});
  document.getElementById('rings').innerHTML=g;}
 
 // Workload curve
@@ -392,8 +418,8 @@ const drawW=()=>{const W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;const
  g+=`<rect x="${X(12)}" y="${T}" width="${X(16)-X(12)}" height="${ih}" fill="var(--soft)"/><text x="${(X(12)+X(16))/2}" y="${T+16}" text-anchor="middle" font-size="12" fill="var(--mut)">${sm?'Holiday':'Thanksgiving break'}</text>`;
  (sm?[0,6,13,19,23]:[0,3,6,9,12,15,19,21,23]).forEach(i=>g+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mut)">${D[i][0]}</text>`);
  g+=`<defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BF5700" stop-opacity=".55"/><stop offset="1" stop-color="#BF5700" stop-opacity=".05"/></linearGradient></defs>`;
- g+=`<path d="${area}" fill="url(#wg)"/><path d="${line}" fill="none" stroke="#BF5700" stroke-width="2.6"/><path d="${cl}" fill="none" stroke="#1f4e79" stroke-width="2" opacity=".85"/>`;
- g+=`<circle cx="${X(n-1)}" cy="${Yc(tot)}" r="4.5" fill="#1f4e79"/><text x="${X(n-1)-8}" y="${Yc(tot)-10}" text-anchor="end" font-size="13" font-weight="700" fill="#1f4e79">${tot} total</text>`;
+ g+=`<path d="${area}" fill="url(#wg)"/><path d="${line}" fill="none" stroke="#BF5700" stroke-width="2.6"/><path d="${cl}" fill="none" stroke="#005f86" stroke-width="2" opacity=".85"/>`;
+ g+=`<circle cx="${X(n-1)}" cy="${Yc(tot)}" r="4.5" fill="#005f86"/><text x="${X(n-1)-8}" y="${Yc(tot)-10}" text-anchor="end" font-size="13" font-weight="700" fill="#005f86">${tot} total</text>`;
  [[21,'5 on Dec 2'],[6,'3 on Nov 17']].forEach(([i,t])=>{g+=`<circle cx="${X(i)}" cy="${Y(D[i][1])}" r="4.5" fill="#BF5700" stroke="var(--bg)" stroke-width="2"/>`;if(!sm||i==21)g+=`<text x="${X(i)}" y="${Y(D[i][1])-10}" text-anchor="${i==21?'end':'middle'}" font-size="13" font-weight="700" fill="var(--or2)">${t}</text>`;});
  sv.innerHTML=g;};
 const ro=new ResizeObserver(drawW);ro.observe(sv);
