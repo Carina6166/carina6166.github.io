@@ -195,11 +195,11 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
   <div class="story">
     <div class="kick">Workload</div>
     <h2>Steady output, with peaks around network meetings</h2>
-    <p>Across ReCARDO, CPRIT and Dept Q, the work is steady. The curve below comes from a single folder, my Overleaf documents from mid-November to December 4, 2026, plus one webinar deck: 23 pieces in about three weeks. Output spikes in the days around network meetings and seminars, when minutes, agendas and flyers all fall due together. The folder doesn't show the rest of the job: scheduling, budgets and reimbursements, website updates, seminar tech support and constant cross-site follow-up.</p>
+    <p>Across ReCARDO, CPRIT and Dept Q, the work is steady. The curve below comes from a single folder, my Overleaf documents from mid-November to December 10, 2026, plus one webinar deck: 29 pieces in about four weeks. Output spikes in the days around network meetings and seminars, when minutes, agendas and flyers all fall due together. The folder doesn't show the rest of the job: scheduling, budgets and reimbursements, website updates, seminar tech support and constant cross-site follow-up.</p>
   </div>
   <div class="chart">
     <div class="ck"><span><i class="sw a"></i>Documents finished per day</span><span><i class="sw c"></i>Running total</span></div>
-    <div class="fig"><svg id="wsvg" role="img" aria-label="Documents per day from Nov 11 to Dec 4, 2026: 23 in total, peaking at 5 on Dec 2 and 3 on Nov 17"></svg></div>
+    <div class="fig"><svg id="wsvg" role="img" aria-label="Documents per day from Nov 11 to Dec 10, 2026: 29 in total, peaking at 5 on Dec 2 and 3 on Nov 17"></svg></div>
     <div class="types" id="types"></div>
     <p class="src">Each file is dated by its last edit. Thanksgiving week (Nov 23–27) was a holiday break.</p>
   </div>
@@ -313,7 +313,7 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
       <div><svg viewBox="0 0 24 24" fill="none" stroke="#BF5700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><b>Music</b><span>The soundtrack to focus and rest</span></div>
       <div><svg viewBox="0 0 24 24" fill="none" stroke="#BF5700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><path d="M12 8v5M5 17c2-1 4-4 7-4s5 3 7 4M4 20h16"/></svg><b>Meditation</b><span>A daily practice of stillness and clarity</span></div>
     </div>
-    <p style="font-size:15px">I also build things for fun. My <b>group practice check-in app</b> is a cross-platform mobile app (React Native, Expo and Supabase) for a community study group. It's now at version 2.9.1 after 27 builds.</p>
+    <p style="font-size:15px">I also build things for fun. My <b>Daily Task</b> app is a cross-platform mobile app (React Native, Expo and Supabase) for a community study group. It's now at version 2.9.1 after 27 builds.</p>
   </div>
 </div></section>
 
@@ -413,11 +413,11 @@ document.getElementById('sites').innerHTML=SITES.map(([n,c,,,k],i)=>`<li class="
  document.getElementById('rings').innerHTML=g;}
 
 // Workload curve
-const D=[["Nov 11",1],["Nov 12",1],["Nov 13",0],["Nov 14",1],["Nov 15",0],["Nov 16",0],["Nov 17",3],["Nov 18",1],["Nov 19",2],["Nov 20",1],["Nov 21",0],["Nov 22",0],["Nov 23",0],["Nov 24",0],["Nov 25",0],["Nov 26",0],["Nov 27",0],["Nov 28",0],["Nov 29",0],["Nov 30",2],["Dec 1",1],["Dec 2",5],["Dec 3",4],["Dec 4",1]];
-document.getElementById('types').innerHTML=[["11","minutes &amp; agendas"],["6","flyers &amp; brochures"],["2","funding calls"],["1","newsletter"],["1","webinar deck"],["2","recommendation letters"]].map(([n,t])=>`<span><b>${n}</b>${t}</span>`).join('');
+const D=[["Nov 11",1],["Nov 12",1],["Nov 13",0],["Nov 14",1],["Nov 15",0],["Nov 16",0],["Nov 17",3],["Nov 18",1],["Nov 19",2],["Nov 20",1],["Nov 21",0],["Nov 22",0],["Nov 23",0],["Nov 24",0],["Nov 25",0],["Nov 26",0],["Nov 27",0],["Nov 28",0],["Nov 29",0],["Nov 30",2],["Dec 1",1],["Dec 2",5],["Dec 3",3],["Dec 4",1],["Dec 5",0],["Dec 6",0],["Dec 7",2],["Dec 8",0],["Dec 9",4],["Dec 10",1]];
+document.getElementById('types').innerHTML=[["13","minutes &amp; agendas"],["8","flyers &amp; brochures"],["3","funding calls"],["2","newsletters"],["1","webinar deck"],["2","recommendation letters"]].map(([n,t])=>`<span><b>${n}</b>${t}</span>`).join('');
 const sv=document.getElementById('wsvg');
 const drawW=()=>{const W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;const sm=W<520;
- const L=sm?26:34,R=sm?30:40,T=24,B=30,iw=W-L-R,ih=H-T-B,n=D.length,mxD=5,tot=23;
+ const L=sm?26:34,R=sm?30:40,T=24,B=30,iw=W-L-R,ih=H-T-B,n=D.length,mxD=5,tot=29;
  const X=i=>L+i*iw/(n-1),Y=v=>T+ih-v/mxD*ih,Yc=v=>T+ih-v/tot*ih;
  let cum=0;const C=D.map(d=>cum+=d[1]);const pts=D.map((d,i)=>[X(i),Y(d[1])]);
  const curve=p=>{let d=`M${p[0][0]},${p[0][1]}`;for(let i=0;i<p.length-1;i++){const p0=p[i-1]||p[i],p1=p[i],p2=p[i+1],p3=p[i+2]||p2;const c1x=p1[0]+(p2[0]-p0[0])/6,c1y=Math.min(T+ih,p1[1]+(p2[1]-p0[1])/6),c2x=p2[0]-(p3[0]-p1[0])/6,c2y=Math.min(T+ih,p2[1]-(p3[1]-p1[1])/6);d+=` C${c1x.toFixed(1)},${c1y.toFixed(1)} ${c2x.toFixed(1)},${c2y.toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;}return d;};
@@ -426,11 +426,11 @@ const drawW=()=>{const W=sv.clientWidth,H=sv.clientHeight;if(!W||!H)return;const
  let g='';
  for(let v=0;v<=5;v++){g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/>`;if(!sm||v%5==0)g+=`<text x="${L-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="var(--mut)">${v}</text>`;}
  g+=`<rect x="${X(12)}" y="${T}" width="${X(16)-X(12)}" height="${ih}" fill="var(--soft)"/><text x="${(X(12)+X(16))/2}" y="${T+16}" text-anchor="middle" font-size="12" fill="var(--mut)">${sm?'Holiday':'Thanksgiving break'}</text>`;
- (sm?[0,6,13,19,23]:[0,3,6,9,12,15,19,21,23]).forEach(i=>g+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mut)">${D[i][0]}</text>`);
+ (sm?[0,6,13,19,29]:[0,3,6,9,12,15,19,21,24,26,29]).forEach(i=>g+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="var(--mut)">${D[i][0]}</text>`);
  g+=`<defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BF5700" stop-opacity=".55"/><stop offset="1" stop-color="#BF5700" stop-opacity=".05"/></linearGradient></defs>`;
  g+=`<path d="${area}" fill="url(#wg)"/><path d="${line}" fill="none" stroke="#BF5700" stroke-width="2.6"/><path d="${cl}" fill="none" stroke="#005f86" stroke-width="2" opacity=".85"/>`;
  g+=`<circle cx="${X(n-1)}" cy="${Yc(tot)}" r="4.5" fill="#005f86"/><text x="${X(n-1)-8}" y="${Yc(tot)-10}" text-anchor="end" font-size="13" font-weight="700" fill="#005f86">${tot} total</text>`;
- [[21,'5 on Dec 2'],[6,'3 on Nov 17']].forEach(([i,t])=>{g+=`<circle cx="${X(i)}" cy="${Y(D[i][1])}" r="4.5" fill="#BF5700" stroke="var(--bg)" stroke-width="2"/>`;if(!sm||i==21)g+=`<text x="${X(i)}" y="${Y(D[i][1])-10}" text-anchor="${i==21?'end':'middle'}" font-size="13" font-weight="700" fill="var(--or2)">${t}</text>`;});
+ [[21,'5 on Dec 2'],[28,'4 on Dec 9'],[6,'3 on Nov 17']].forEach(([i,t])=>{g+=`<circle cx="${X(i)}" cy="${Y(D[i][1])}" r="4.5" fill="#BF5700" stroke="var(--bg)" stroke-width="2"/>`;if(!sm||i==21)g+=`<text x="${i==28?X(i)-10:X(i)}" y="${i==28?Y(D[i][1])+22:Y(D[i][1])-10}" text-anchor="${i==21?'end':i==28?'end':'middle'}" font-size="13" font-weight="700" fill="var(--or2)">${t}</text>`;});
  sv.innerHTML=g;};
 const ro=new ResizeObserver(drawW);ro.observe(sv);
 
